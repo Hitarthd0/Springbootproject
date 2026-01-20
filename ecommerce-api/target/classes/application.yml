@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ecommerce-api
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce_db
+
+payment:
+  service:
+    url: http://localhost:8081
